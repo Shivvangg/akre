@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ml-practice"
+version = "0.1.0"
+description = "AI backend RAG system monorepo"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "celery",
+    "redis",
+    "psycopg2-binary",
+    "sqlalchemy",
+    "pydantic",
+    "pydantic-settings",
+    "langchain",
+    "langchain-community",
+    "openai"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+
+[tool.black]
+line-length = 88

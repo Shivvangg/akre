@@ -1,0 +1,24 @@
+# Core Web Server
+fastapi         # Web framework for building APIs
+uvicorn         # ASGI server for FastAPI
+python-dotenv   # Loads environment variables from .env file
+
+# Request Parsing and Validation
+pydantic[email] # Data validation and settings management
+pydantic-settings # Pydantic v2 settings management
+
+# Database
+sqlalchemy      # SQL toolkit and Object-Relational Mapping (ORM)
+psycopg2-binary # PostgreSQL database adapter for Python
+
+# Background Tasks & Caching
+celery          # Distributed task queue
+redis           # Redis client for Celery broker/backend
+
+# Vector Database
+pinecone-client # Pinecone vector database SDK
+
+# LLM Frameworks (Future usage)
+langchain
+langchain-community
+openai
