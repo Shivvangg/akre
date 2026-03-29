@@ -1,7 +1,0 @@
-Traceback (most recent call last):
-  File "C:\Users\shiva\Documents\akre\run_test.py", line 5, in <module>
-    test_query_pipeline_integration()
-  File "C:\Users\shiva\Documents\akre\tests\integration\test_query_pipeline.py", line 34, in test_query_pipeline_integration
-    assert len(filtered_data["sources"]) == 1
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError
